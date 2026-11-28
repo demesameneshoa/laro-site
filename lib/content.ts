@@ -26,10 +26,12 @@ export const company = {
   address: [
     'Cameroon St, Bole Sub-City, Woreda 03',
     'Bole Medhanialem Church Area',
-    'Morning Star Mall, 4th Floor, Office #426',
+    'Morning Star Mall, 4th Floor, Suite 426',
     'Addis Ababa, Ethiopia',
   ],
-  mapQuery: 'Morning Star Mall, Cameroon St, Bole Medhanialem, Addis Ababa, Ethiopia',
+  // Google Maps: the "LARO Advertising plc" business listing (8.9967211, 38.7864536)
+  mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d985.0!2d38.7864536!3d8.9967211!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b857b4642c6ab%3A0x98dad47f6b289493!2sLARO%20Advertising%20plc!5e0!3m2!1sen!2set!4v1764300000000!5m2!1sen!2set',
+  mapLink: 'https://www.google.com/maps/place/LARO+Advertising+plc/@8.9967211,38.7864536,17z/data=!3m1!4b1!4m6!3m5!1s0x164b857b4642c6ab:0x98dad47f6b289493!8m2!3d8.9967211!4d38.7864536!16s%2Fg%2F11zkw6fdzb',
   socials: [
     { label: 'Facebook', href: '#' },
     { label: 'LinkedIn', href: '#' },

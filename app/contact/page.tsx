@@ -4,10 +4,9 @@ import { PageHero } from '@/components/Blocks';
 import QuoteForm from '@/components/QuoteForm';
 import { Chat, Mail, Phone, Pin } from '@/components/Icons';
 
-export const metadata: Metadata = { title: 'Contact', description: 'Request a quote from LARO Advertising PLC. Morning Star Mall, 4th Floor, Office #426, Bole Medhanialem, Addis Ababa. +251 954 676 767.' };
+export const metadata: Metadata = { title: 'Contact', description: 'Request a quote from LARO Advertising PLC. Morning Star Mall, 4th Floor, Suite 426, Bole Medhanialem, Addis Ababa. +251 954 676 767.' };
 
 export default function ContactPage() {
-  const map = `https://www.google.com/maps?q=${encodeURIComponent(company.mapQuery)}&output=embed`;
   return (
     <>
       <PageHero crumb="Contact" title="Request a Quote" lead="Send us your brief, quantities and timeline. We come back with a costed proposal, samples where needed and a delivery plan." />
@@ -31,7 +30,7 @@ export default function ContactPage() {
           <h2 className="eyebrow">Legal & company information</h2>
           <dl>{company.legal.map((x) => (<div key={x.k}><dt>{x.k}</dt><dd>{x.v}</dd></div>))}</dl>
         </div>
-        <div className="container"><iframe className="map reveal" title="Map to LARO Advertising PLC" src={map} loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></div>
+        <div className="container"><iframe className="map reveal" title="Map to LARO Advertising PLC" src={company.mapEmbed} loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></div>
       </section>
     </>
   );
