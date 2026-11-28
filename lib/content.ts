@@ -213,6 +213,8 @@ export const testimonials: Testimonial[] = [
     name: 'Ato Fraol Tafa', role: 'State Minister of Logistics', org: 'Formerly at Immigration and Citizenship Services' },
   { quote: ['We have known LARO Advertising PLC for more than a decade and have consistently appreciated their professionalism, integrity, and dedication to delivering quality work. Throughout our longstanding relationship, LARO has provided printing and signage services for the properties we manage and other projects, demonstrating a strong commitment to quality, reliability, and client satisfaction.', 'Their good faith, attention to detail, and dedication to meeting our requirements have made them a trusted partner over the years. We value our relationship with LARO Advertising PLC and confidently recommend their services to organizations seeking a dependable and professional advertising and printing partner.'],
     name: 'Mr. Nega Asfeha', role: 'Chief Executive Officer', org: 'Baladera Property Management and Investment Consultant' },
+  { quote: ['I have had the pleasure of working with LARO Advertising PLC on various printing and office signage projects. Throughout our collaboration, they have demonstrated professionalism, reliability, and a strong commitment to quality. I particularly appreciate their responsiveness and ability to deliver high-quality work within short timelines. I highly recommend LARO Advertising PLC as a trusted and dependable service provider.'],
+    name: 'Noh Balch', role: 'Communication Specialist', org: 'Save the Children – Ethiopia', logo: '/images/clients/save-the-children.png' },
 ];
 
 export const integrated = {
