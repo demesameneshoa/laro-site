@@ -7,6 +7,7 @@ import ScrollFx from '@/components/ScrollFx';
 import Cursor from '@/components/Cursor';
 import Preloader from '@/components/Preloader';
 import PageTransition from '@/components/PageTransition';
+import Analytics from '@/components/Analytics';
 import './globals.css';
 
 const dmSans = DM_Sans({ subsets: ['latin'], weight: ['300', '400', '500', '600', '700'], variable: '--font-dm', display: 'swap' });
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <PageTransition />
         <Cursor />
         <ScrollFx />
+        <Analytics />
       </body>
     </html>
   );

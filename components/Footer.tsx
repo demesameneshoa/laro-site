@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { useState, type FormEvent } from 'react';
 import { company, services } from '@/lib/content';
+import { track } from '@/lib/track';
 import { ArrowUpRight, Mail, Phone, Pin, Chat } from './Icons';
 
 // Green "Let's connect!" panel with a short contact form, then the link columns.
@@ -14,7 +15,7 @@ export default function Footer() {
     try {
       const res = await fetch('/api/quote', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...Object.fromEntries(new FormData(form).entries()), form: 'message', page: window.location.pathname }) });
       if (!res.ok) throw new Error();
-      setState('sent'); form.reset();
+      setState('sent'); form.reset(); track('generate_lead', { form: 'footer_message' });
     } catch { setState('error'); }
   }
   return (

@@ -1,6 +1,7 @@
 'use client';
 import { useState, type FormEvent } from 'react';
 import { services } from '@/lib/content';
+import { track } from '@/lib/track';
 import { ArrowUpRight, Check } from './Icons';
 
 const budgets = ['Under ETB 30,000', 'ETB 30k – 100k', 'ETB 100k – 500k', 'Above ETB 500k', 'Not sure yet'];
@@ -19,7 +20,7 @@ export default function QuoteForm() {
     try {
       const res = await fetch('/api/quote', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
       if (!res.ok) throw new Error();
-      setState('sent'); form.reset(); setPicked([]); setBudget('');
+      setState('sent'); track('generate_lead', { form: 'quote_request', services: picked.join(', '), budget }); form.reset(); setPicked([]); setBudget('');
     } catch { setState('error'); }
   }
   if (state === 'sent') {
