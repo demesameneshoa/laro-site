@@ -1011,3 +1011,10 @@ img.is-contain { object-fit: contain !important; }
 /* Two photos side by side (images prop), each shown whole at its own shape, together spanning the page width */
 .ph-media.pair { display: flex; align-items: flex-start; gap: clamp(8px, 1cqi, 16px); border-radius: 0; overflow: visible; }
 .ph-media.pair img { flex: 1 1 0; min-width: 0; border-radius: 12px; }
+
+/* About → Credentials: photos from the recognition ceremony under the certificates */
+.rec-event { margin: clamp(40px, 4cqi, 64px) 0 0; display: flex; flex-direction: column; gap: 14px; }
+.rec-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(10px, 1.2cqi, 18px); }
+.rec-photos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; display: block; }
+.rec-event figcaption { font-size: 15px; color: var(--ink-2); }
+@container site (min-width: 1181px) { .rec-photos { max-width: 980px; } }

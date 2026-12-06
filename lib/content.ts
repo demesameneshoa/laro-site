@@ -364,6 +364,15 @@ export const credentials: Credential[] = [
   { t: 'Certificate of Good Performance', org: 'Ethiopian Statistical Service (ESS)', year: 'October 2026', kind: 'Certificate', image: '/images/credentials/ess-certificate-of-good-performance.jpg' },
 ];
 
+// Recognition moment shown under the certificates on the About page
+export const recognition = {
+  caption: 'Receiving ESL’s certificate of appreciation at the Dire Dawa Port inauguration and ESL re-brand launch ceremony.',
+  photos: [
+    { src: '/images/work/esl-recognition-handover-2.jpg', alt: 'LARO receiving a certificate of appreciation from Ethiopian Shipping & Logistics on stage', pos: '50% 40%' },
+    { src: '/images/work/esl-relaunch-ceremony-stage.jpg', alt: 'The ESL re-brand launch ceremony stage with the new Ethiopian Shipping & Logistics branding', pos: '50% 45%' },
+  ],
+};
+
 export const brochure = {
   file: '/docs/LARO-Company-Profile-2026.pdf',
   title: 'Company Profile 2026',
@@ -380,10 +389,12 @@ export type Project = { slug: string; title: string; client?: string; services: 
 export const projects: Project[] = [
   {
     slug: "esl-brand-identity", title: "Brand identity & guidelines", client: "Ethiopian Shipping & Logistics (ESL)", services: ["Branding"],
-    summary: "Our largest branding project: the brand identity for Ethiopian Shipping & Logistics, from the bilingual logo and brand values to colour versions and brand guidelines.",
+    summary: "Our largest branding project: the brand identity for Ethiopian Shipping & Logistics, from the bilingual logo and brand values to colour versions and brand guidelines. The new brand was launched at ESL’s Dire Dawa Port inauguration and re-brand launch ceremony, where LARO was recognized with a certificate of appreciation.",
     scope: ["Bilingual logo (Amharic & English)", "Brand values and brand story", "Logo colour versions: primary, inverted and greyscale", "Brand guidelines"],
     media: [
       {src: "/images/work/esl-brand-identity.jpg", pos: "50% 50%"},
+      {src: "/images/work/esl-recognition-handover.jpg", pos: "50% 42%"},
+      {src: "/images/work/esl-recognition-speech.jpg", pos: "50% 38%"},
     ],
   },
   {

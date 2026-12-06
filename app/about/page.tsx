@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { commitment, coreValues, future, intro, leadership, mission, representsClient, vision, why } from '@/lib/content';
+import { commitment, coreValues, future, intro, leadership, mission, recognition, representsClient, vision, why } from '@/lib/content';
 import { LogoWall, PageHero, SecHead } from '@/components/Blocks';
 import Testimonials from '@/components/Testimonials';
 import WeAre from '@/components/WeAre';
@@ -131,6 +131,12 @@ export default function AboutPage() {
         <div className="container">
           <SecHead eyebrow="Credentials" title="Certificates & Credentials" lead="Certificates and recognitions from the organizations we work with. Select any item to view it larger." />
           <Credentials />
+          <figure className="rec-event reveal">
+            <div className="rec-photos">
+              {recognition.photos.map((p) => <img key={p.src} src={p.src} alt={p.alt} style={{ objectPosition: p.pos }} loading="lazy" />)}
+            </div>
+            <figcaption>{recognition.caption}</figcaption>
+          </figure>
         </div>
       </section>
       <section className="sec future-sec" id="future">
