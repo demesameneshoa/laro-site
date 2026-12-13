@@ -362,6 +362,7 @@ export type Credential = { t: string; org: string; year: string; kind: 'Certific
 export const credentials: Credential[] = [
   { t: 'Certificate of Appreciation', org: 'Ethiopian Shipping & Logistics (ESL)', year: 'February 2023', kind: 'Recognition', image: '/images/credentials/esl-certificate-of-appreciation.jpg', landscape: true },
   { t: 'Certificate of Good Performance', org: 'Ethiopian Statistical Service (ESS)', year: 'October 2026', kind: 'Certificate', image: '/images/credentials/ess-certificate-of-good-performance.jpg' },
+  { t: 'Certificate of Good Performance', org: 'Information Network Security Administration (INSA)', year: 'December 2026', kind: 'Recognition', image: '/images/credentials/insa-certificate-of-good-performance.jpg', landscape: true },
 ];
 
 // Recognition moment shown under the certificates on the About page
