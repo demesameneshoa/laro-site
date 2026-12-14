@@ -76,9 +76,9 @@ export default function AboutPage() {
           <SecHead eyebrow="Our team at work" title="One Team, Brief to Delivery" lead="Account managers, designers and production coordinators working side by side on every project, from the first meeting to final installation." />
           <div className="team-mosaic">
             {[
-              ['/images/work/team-brief.jpg', 'The LARO team reviewing a client brief'],
+              ['/images/work/team-brief-meeting.jpg', 'The LARO team reviewing a client brief'],
               ['/images/work/team-design.jpg', 'Designers refining artwork together'],
-              ['/images/work/team-review.jpg', 'Checking a proof before production'],
+              ['/images/work/team-boardroom-review.jpg', 'Project review in the LARO boardroom'],
               ['/images/work/adey-abeba-carpet-production.jpg', 'Supervising production of an Adey Abeba carpet'],
             ].map(([src, alt], i) => (
               <figure key={src} className={`tm-${i} reveal`} style={{ ['--d' as string]: `${i * 80}ms` }}>
